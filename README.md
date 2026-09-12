@@ -1,6 +1,6 @@
 # Pokémon Memory Card Game
 
-A simple Pokémon memory card game built with React for The Odin Project.
+A simple Pokémon memory card game built with React
 
 ## Live Demo
 
